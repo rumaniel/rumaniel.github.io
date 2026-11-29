@@ -1,18 +1,18 @@
 ---
 layout: project
 slug: solitaire
-title: Solitaire
+title: Mangru Solitaire
 subtitle: A classic card game made with Unity
 status: Live
 order: 1
 image: /assets/portfolio/solitaire/feature-graphic.png
-image_alt: Solitaire feature graphic
+image_alt: Mangru Solitaire feature graphic
 tech: [Unity 6.3 LTS, C#, VContainer, R3, UniTask, MemoryPack, Addressables, Google Play Games, Firebase, Unity Adaptive Performance, GitHub Actions]
 links:
   - label: Google Play
     url: https://play.google.com/store/apps/details?id=com.mangru.solitaire
   - label: itch.io
-    url: https://rumaniel.itch.io/solitaire-tower
+    url: https://studiomangru.itch.io/mangru-solitaire
   - label: GitHub
     url: https://github.com/rumaniel/solitaire-portfolio
 permalink: /portfolio/solitaire/
@@ -20,7 +20,7 @@ lang: en
 page_id: project-solitaire
 ---
 
-A mobile solitaire game with five game modes (Klondike · Easthaven · Spider · Pyramid · TriPeaks). The core design decision is to **enforce Clean Architecture at the assembly (asmdef) boundary** so that domain logic is fully decoupled from Unity. What started as a single solitaire grew into a multi-variant platform spanning both pile games (Klondike/Easthaven/Spider) and board games (Pyramid/TriPeaks). The game is live on Google Play and itch.io. Core mechanics — shuffle seeding, hint ordering, auto-win detection, solvers — are pure C# and unit-tested with NUnit.
+**Mangru Solitaire** (formerly Solitaire Tower) is a mobile solitaire game with five game modes (Klondike · Easthaven · Spider · Pyramid · TriPeaks). The core design decision is to **enforce Clean Architecture at the assembly (asmdef) boundary** so that domain logic is fully decoupled from Unity. What started as a single solitaire grew into a multi-variant platform spanning both pile games (Klondike/Easthaven/Spider) and board games (Pyramid/TriPeaks). The game is live on Google Play and itch.io. Core mechanics — shuffle seeding, hint ordering, auto-win detection, solvers — are pure C# and unit-tested with NUnit.
 
 ## At a glance
 
@@ -260,15 +260,15 @@ Today everything ships as **local bundles inside the app**. Splitting to a remot
 
 ## Screenshots
 
-![Lobby](/assets/portfolio/solitaire/screenshots/01-lobby.png)
+![Lobby](/assets/portfolio/solitaire/screenshots/en/02-lobby.png)
 
-![Mid-game](/assets/portfolio/solitaire/screenshots/02-midgame.png)
+![Klondike in progress](/assets/portfolio/solitaire/screenshots/en/01-klondike.png)
 
-![Hint overlay](/assets/portfolio/solitaire/screenshots/04-hint.png)
+![Daily Challenge result](/assets/portfolio/solitaire/screenshots/en/06-daily.png)
 
-![Win panel](/assets/portfolio/solitaire/screenshots/06-win-panel.png)
+![Win panel](/assets/portfolio/solitaire/screenshots/en/07-win.png)
 
-![Stats screen](/assets/portfolio/solitaire/screenshots/07-stats.png)
+![Stats screen](/assets/portfolio/solitaire/screenshots/en/08-stats.png)
 
 ## Testing & CI/CD
 

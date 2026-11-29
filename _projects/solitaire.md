@@ -1,18 +1,18 @@
 ---
 layout: project
 slug: solitaire
-title: Solitaire
+title: 망루 솔리테어 (Mangru Solitaire)
 subtitle: Unity로 만든 클래식 카드 게임
 status: 서비스 중
 order: 1
-image: /assets/portfolio/solitaire/feature-graphic.png
-image_alt: Solitaire feature graphic
+image: /assets/portfolio/solitaire/feature-graphic.ko.png
+image_alt: 망루 솔리테어 피처 그래픽
 tech: [Unity 6.3 LTS, C#, VContainer, R3, UniTask, MemoryPack, Addressables, Google Play Games, Firebase, Unity Adaptive Performance, GitHub Actions]
 links:
   - label: Google Play
     url: https://play.google.com/store/apps/details?id=com.mangru.solitaire
   - label: itch.io
-    url: https://rumaniel.itch.io/solitaire-tower
+    url: https://studiomangru.itch.io/mangru-solitaire
   - label: GitHub
     url: https://github.com/rumaniel/solitaire-portfolio
 permalink: /portfolio/solitaire/
@@ -20,7 +20,7 @@ lang: ko
 page_id: project-solitaire
 ---
 
-5종의 게임 모드(클론다이크 · 이스트헤이븐 · 스파이더 · 피라미드 · 트라이픽스)를 지원하는 모바일 솔리테어 게임이며, **Clean Architecture를 어셈블리(asmdef) 경계로 강제**해서 도메인 로직을 Unity 의존성과 완전히 분리한 것이 핵심 설계입니다. 단일 솔리테어에서 시작해 파일 기반(클론다이크/이스트헤이븐/스파이더)과 보드 기반(피라미드/트라이픽스)을 모두 품는 멀티 변형 플랫폼으로 확장됐습니다. Google Play와 itch.io에 출시되어 있고, 셔플 시드·힌트 정렬·자동승 판정·솔버 같은 핵심 로직은 순수 C#으로 분리되어 NUnit 단위 테스트로 검증됩니다.
+**망루 솔리테어**(Mangru Solitaire, 구 Solitaire Tower)는 5종의 게임 모드(클론다이크 · 이스트헤이븐 · 스파이더 · 피라미드 · 트라이픽스)를 지원하는 모바일 솔리테어 게임이며, **Clean Architecture를 어셈블리(asmdef) 경계로 강제**해서 도메인 로직을 Unity 의존성과 완전히 분리한 것이 핵심 설계입니다. 단일 솔리테어에서 시작해 파일 기반(클론다이크/이스트헤이븐/스파이더)과 보드 기반(피라미드/트라이픽스)을 모두 품는 멀티 변형 플랫폼으로 확장됐습니다. Google Play와 itch.io에 출시되어 있고, 셔플 시드·힌트 정렬·자동승 판정·솔버 같은 핵심 로직은 순수 C#으로 분리되어 NUnit 단위 테스트로 검증됩니다.
 
 ## 프로젝트 한눈에 보기
 
@@ -260,15 +260,15 @@ public class AddressableSkinAssetGateway : ISkinAssetGateway
 
 ## 스크린샷
 
-![로비 화면](/assets/portfolio/solitaire/screenshots/01-lobby.png)
+![로비 화면](/assets/portfolio/solitaire/screenshots/ko/02-lobby.png)
 
-![인게임 진행](/assets/portfolio/solitaire/screenshots/02-midgame.png)
+![클론다이크 진행](/assets/portfolio/solitaire/screenshots/ko/01-klondike.png)
 
-![힌트 표시](/assets/portfolio/solitaire/screenshots/04-hint.png)
+![데일리 챌린지 결과](/assets/portfolio/solitaire/screenshots/ko/06-daily.png)
 
-![승리 패널](/assets/portfolio/solitaire/screenshots/06-win-panel.png)
+![승리 패널](/assets/portfolio/solitaire/screenshots/ko/07-win.png)
 
-![통계 화면](/assets/portfolio/solitaire/screenshots/07-stats.png)
+![통계 화면](/assets/portfolio/solitaire/screenshots/ko/08-stats.png)
 
 ## 테스트 & CI/CD
 
