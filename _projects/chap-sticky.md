@@ -23,6 +23,14 @@ page_id: project-chap-sticky
 
 ![플레이 루프 — 조준, 던지기, 부착, 크롤](/assets/portfolio/chap-sticky/ko/itch_play.gif)
 
+<div class="shot-grid shot-grid--five">
+  <a href="/assets/portfolio/chap-sticky/ko/itch_s1_aim.png"><img src="/assets/portfolio/chap-sticky/ko/itch_s1_aim.png" alt="던지기 조준" width="960" height="1600" loading="lazy"></a>
+  <a href="/assets/portfolio/chap-sticky/ko/itch_s3_curve.png"><img src="/assets/portfolio/chap-sticky/ko/itch_s3_curve.png" alt="스핀을 장전한 마그누스 커브" width="960" height="1600" loading="lazy"></a>
+  <a href="/assets/portfolio/chap-sticky/ko/itch_s2_crawl.png"><img src="/assets/portfolio/chap-sticky/ko/itch_s2_crawl.png" alt="칠판에 붙어 버티기" width="960" height="1600" loading="lazy"></a>
+  <a href="/assets/portfolio/chap-sticky/ko/itch_s4_party.png"><img src="/assets/portfolio/chap-sticky/ko/itch_s4_party.png" alt="파티 모드 (동시 크롤)" width="960" height="1600" loading="lazy"></a>
+  <a href="/assets/portfolio/chap-sticky/ko/itch_s5_glass.png"><img src="/assets/portfolio/chap-sticky/ko/itch_s5_glass.png" alt="유리창" width="960" height="1600" loading="lazy"></a>
+</div>
+
 ## 프로젝트 한눈에 보기
 
 | 항목 | 값 |
@@ -170,18 +178,6 @@ v1.0.2에서 캐릭터, 벽, 방, HUD, 메뉴까지 전부 다시 그렸습니�
 - **빌드 스텝 없음** — `game/index.html`을 더블클릭하면 `file://`에서도 그대로 돕니다.
 
 용량과 저작권 리스크를 줄이는 동시에, 모바일은 Capacitor로 감싸 AAB만 뽑으면 돼서 파이프라인이 단순합니다.
-
-## 스크린샷
-
-![던지기 조준](/assets/portfolio/chap-sticky/ko/itch_s1_aim.png)
-
-![스핀을 장전한 마그누스 커브](/assets/portfolio/chap-sticky/ko/itch_s3_curve.png)
-
-![칠판에 붙어 버티기](/assets/portfolio/chap-sticky/ko/itch_s2_crawl.png)
-
-![파티 모드 (동시 크롤)](/assets/portfolio/chap-sticky/ko/itch_s4_party.png)
-
-![유리창](/assets/portfolio/chap-sticky/ko/itch_s5_glass.png)
 
 ## 배포
 

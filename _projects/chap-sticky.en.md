@@ -23,6 +23,14 @@ A physics minigame where you **flick a sticky toy at a wall**, it splats and cli
 
 ![Play loop — aim, throw, stick, crawl](/assets/portfolio/chap-sticky/en/itch_play.gif)
 
+<div class="shot-grid shot-grid--five">
+  <a href="/assets/portfolio/chap-sticky/en/itch_s1_aim.png"><img src="/assets/portfolio/chap-sticky/en/itch_s1_aim.png" alt="Aiming the throw" width="960" height="1600" loading="lazy"></a>
+  <a href="/assets/portfolio/chap-sticky/en/itch_s3_curve.png"><img src="/assets/portfolio/chap-sticky/en/itch_s3_curve.png" alt="Loading spin for a Magnus curve" width="960" height="1600" loading="lazy"></a>
+  <a href="/assets/portfolio/chap-sticky/en/itch_s2_crawl.png"><img src="/assets/portfolio/chap-sticky/en/itch_s2_crawl.png" alt="Hanging on to the chalkboard" width="960" height="1600" loading="lazy"></a>
+  <a href="/assets/portfolio/chap-sticky/en/itch_s4_party.png"><img src="/assets/portfolio/chap-sticky/en/itch_s4_party.png" alt="Party mode (simultaneous crawl)" width="960" height="1600" loading="lazy"></a>
+  <a href="/assets/portfolio/chap-sticky/en/itch_s5_glass.png"><img src="/assets/portfolio/chap-sticky/en/itch_s5_glass.png" alt="Window" width="960" height="1600" loading="lazy"></a>
+</div>
+
 ## At a glance
 
 | Property | Value |
@@ -170,18 +178,6 @@ The web build has zero runtime dependencies, on purpose.
 - **No build step** — double-click `game/index.html` and it runs, even from `file://`.
 
 That keeps file size and copyright risk down, while mobile is just a Capacitor wrapper that emits an AAB — a simple pipeline.
-
-## Screenshots
-
-![Aiming the throw](/assets/portfolio/chap-sticky/en/itch_s1_aim.png)
-
-![Loading spin for a Magnus curve](/assets/portfolio/chap-sticky/en/itch_s3_curve.png)
-
-![Hanging on to the chalkboard](/assets/portfolio/chap-sticky/en/itch_s2_crawl.png)
-
-![Party mode (simultaneous crawl)](/assets/portfolio/chap-sticky/en/itch_s4_party.png)
-
-![Window](/assets/portfolio/chap-sticky/en/itch_s5_glass.png)
 
 ## Deployment
 
