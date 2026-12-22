@@ -22,6 +22,32 @@ page_id: project-solitaire
 
 **Mangru Solitaire** (formerly Solitaire Tower) is a mobile solitaire game with five game modes (Klondike · Easthaven · Spider · Pyramid · TriPeaks). The core design decision is to **enforce Clean Architecture at the assembly (asmdef) boundary** so that domain logic is fully decoupled from Unity. What started as a single solitaire grew into a multi-variant platform spanning both pile games (Klondike/Easthaven/Spider) and board games (Pyramid/TriPeaks). The game is live on Google Play and itch.io. Core mechanics — shuffle seeding, hint ordering, auto-win detection, solvers — are pure C# and unit-tested with NUnit.
 
+<div class="shot-grid">
+  <a href="/assets/portfolio/solitaire/screenshots/en/02-lobby.png"><img src="/assets/portfolio/solitaire/screenshots/en/02-lobby.png" alt="Lobby" width="1080" height="2400" loading="lazy"></a>
+  <a href="/assets/portfolio/solitaire/screenshots/en/01-klondike.png"><img src="/assets/portfolio/solitaire/screenshots/en/01-klondike.png" alt="Klondike in progress" width="1080" height="1920" loading="lazy"></a>
+  <a href="/assets/portfolio/solitaire/screenshots/en/03-spider.jpg"><img src="/assets/portfolio/solitaire/screenshots/en/03-spider.jpg" alt="Spider in progress" width="1080" height="1920" loading="lazy"></a>
+  <a href="/assets/portfolio/solitaire/screenshots/en/04-pyramid.jpg"><img src="/assets/portfolio/solitaire/screenshots/en/04-pyramid.jpg" alt="Pyramid in progress" width="1080" height="1920" loading="lazy"></a>
+  <a href="/assets/portfolio/solitaire/screenshots/en/05-tripeaks.jpg"><img src="/assets/portfolio/solitaire/screenshots/en/05-tripeaks.jpg" alt="TriPeaks in progress" width="1080" height="1920" loading="lazy"></a>
+  <a href="/assets/portfolio/solitaire/screenshots/en/06-daily.png"><img src="/assets/portfolio/solitaire/screenshots/en/06-daily.png" alt="Daily Challenge result" width="1080" height="1920" loading="lazy"></a>
+  <a href="/assets/portfolio/solitaire/screenshots/en/07-win.png"><img src="/assets/portfolio/solitaire/screenshots/en/07-win.png" alt="Win panel with the deal code and share buttons" width="1080" height="1920" loading="lazy"></a>
+  <a href="/assets/portfolio/solitaire/screenshots/en/08-stats.png"><img src="/assets/portfolio/solitaire/screenshots/en/08-stats.png" alt="Stats screen" width="1080" height="2400" loading="lazy"></a>
+</div>
+
+<ul class="video-grid">
+  <li class="video-card">
+    <a href="https://www.youtube.com/watch?v=_CiqN99N1tc" target="_blank" rel="noopener">
+      <span class="video-card__thumb">
+        <img src="https://img.youtube.com/vi/_CiqN99N1tc/hqdefault.jpg" alt="Mangru Solitaire Trailer" loading="lazy">
+        <span class="video-card__play" aria-hidden="true">▶</span>
+      </span>
+      <span class="video-card__meta">
+        <span class="video-card__title">Official trailer</span>
+        <span class="video-card__company">YouTube · Studio Mangru</span>
+      </span>
+    </a>
+  </li>
+</ul>
+
 ## At a glance
 
 | Property | Value |
@@ -320,34 +346,6 @@ At first every bundle shipped inside the app, so adding one skin meant another s
 - **When a saved skin can't load** — if the app starts offline and a remote skin isn't available, it starts with the built-in default. The player's choice is kept and comes back on the next online launch.
 - **Stalled networks** — Addressables 2.4.1 sets no timeout on the binary catalog download, so an unresponsive network could hold up startup forever. A web request hook now puts a limit on the total time.
 - **Test builds kept apart** — a test build once picked up the live catalog, and the CRC mismatch broke every localized string. The catalog name comes from the player version, so any build that isn't a release now gets a `-ci.<run id>` or `-dev` suffix and can't mix with the live one.
-
-## Screenshots & trailer
-
-<div class="shot-grid">
-  <a href="/assets/portfolio/solitaire/screenshots/en/02-lobby.png"><img src="/assets/portfolio/solitaire/screenshots/en/02-lobby.png" alt="Lobby" width="1080" height="2400" loading="lazy"></a>
-  <a href="/assets/portfolio/solitaire/screenshots/en/01-klondike.png"><img src="/assets/portfolio/solitaire/screenshots/en/01-klondike.png" alt="Klondike in progress" width="1080" height="1920" loading="lazy"></a>
-  <a href="/assets/portfolio/solitaire/screenshots/en/03-spider.jpg"><img src="/assets/portfolio/solitaire/screenshots/en/03-spider.jpg" alt="Spider in progress" width="1080" height="1920" loading="lazy"></a>
-  <a href="/assets/portfolio/solitaire/screenshots/en/04-pyramid.jpg"><img src="/assets/portfolio/solitaire/screenshots/en/04-pyramid.jpg" alt="Pyramid in progress" width="1080" height="1920" loading="lazy"></a>
-  <a href="/assets/portfolio/solitaire/screenshots/en/05-tripeaks.jpg"><img src="/assets/portfolio/solitaire/screenshots/en/05-tripeaks.jpg" alt="TriPeaks in progress" width="1080" height="1920" loading="lazy"></a>
-  <a href="/assets/portfolio/solitaire/screenshots/en/06-daily.png"><img src="/assets/portfolio/solitaire/screenshots/en/06-daily.png" alt="Daily Challenge result" width="1080" height="1920" loading="lazy"></a>
-  <a href="/assets/portfolio/solitaire/screenshots/en/07-win.png"><img src="/assets/portfolio/solitaire/screenshots/en/07-win.png" alt="Win panel with the deal code and share buttons" width="1080" height="1920" loading="lazy"></a>
-  <a href="/assets/portfolio/solitaire/screenshots/en/08-stats.png"><img src="/assets/portfolio/solitaire/screenshots/en/08-stats.png" alt="Stats screen" width="1080" height="2400" loading="lazy"></a>
-</div>
-
-<ul class="video-grid">
-  <li class="video-card">
-    <a href="https://www.youtube.com/watch?v=_CiqN99N1tc" target="_blank" rel="noopener">
-      <span class="video-card__thumb">
-        <img src="https://img.youtube.com/vi/_CiqN99N1tc/hqdefault.jpg" alt="Mangru Solitaire Trailer" loading="lazy">
-        <span class="video-card__play" aria-hidden="true">▶</span>
-      </span>
-      <span class="video-card__meta">
-        <span class="video-card__title">Official trailer</span>
-        <span class="video-card__company">YouTube · Studio Mangru</span>
-      </span>
-    </a>
-  </li>
-</ul>
 
 ## Recent updates (v0.0.17 – v0.0.21)
 

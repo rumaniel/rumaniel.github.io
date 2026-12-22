@@ -1342,18 +1342,35 @@ html[data-theme="dark"] .category-count {
 	margin: 1.25rem 0;
 }
 
-@media (max-width: 640px) {
-	.shot-grid {
-		grid-template-columns: repeat(2, 1fr);
-	}
-}
-
 .shot-grid img {
 	width: 100%;
 	aspect-ratio: 9 / 16;
 	object-fit: cover;
 	object-position: top;
 	margin: 0;
+}
+
+.shot-grid--five {
+	grid-template-columns: repeat(5, 1fr);
+}
+
+.shot-grid--five img {
+	aspect-ratio: 3 / 5;
+}
+
+/* On phones the shots become one swipeable row, so the text stays close */
+@media (max-width: 640px) {
+	.shot-grid {
+		display: flex;
+		overflow-x: auto;
+		scroll-snap-type: x proximity;
+		padding-bottom: 0.5rem;
+	}
+
+	.shot-grid a {
+		flex: 0 0 42%;
+		scroll-snap-align: start;
+	}
 }
 
 .project-clip {

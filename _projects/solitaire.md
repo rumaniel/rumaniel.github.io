@@ -22,6 +22,32 @@ page_id: project-solitaire
 
 **망루 솔리테어**(Mangru Solitaire, 구 Solitaire Tower)는 5종의 게임 모드(클론다이크 · 이스트헤이븐 · 스파이더 · 피라미드 · 트라이픽스)를 지원하는 모바일 솔리테어 게임이며, **Clean Architecture를 어셈블리(asmdef) 경계로 강제**해서 도메인 로직을 Unity 의존성과 완전히 분리한 것이 핵심 설계입니다. 단일 솔리테어에서 시작해 파일 기반(클론다이크/이스트헤이븐/스파이더)과 보드 기반(피라미드/트라이픽스)을 모두 품는 멀티 변형 플랫폼으로 확장됐습니다. Google Play와 itch.io에 출시되어 있고, 셔플 시드·힌트 정렬·자동승 판정·솔버 같은 핵심 로직은 순수 C#으로 분리되어 NUnit 단위 테스트로 검증됩니다.
 
+<div class="shot-grid">
+  <a href="/assets/portfolio/solitaire/screenshots/ko/02-lobby.png"><img src="/assets/portfolio/solitaire/screenshots/ko/02-lobby.png" alt="로비 화면" width="1080" height="2400" loading="lazy"></a>
+  <a href="/assets/portfolio/solitaire/screenshots/ko/01-klondike.png"><img src="/assets/portfolio/solitaire/screenshots/ko/01-klondike.png" alt="클론다이크 진행" width="1080" height="1920" loading="lazy"></a>
+  <a href="/assets/portfolio/solitaire/screenshots/ko/03-spider.jpg"><img src="/assets/portfolio/solitaire/screenshots/ko/03-spider.jpg" alt="스파이더 진행" width="1080" height="1920" loading="lazy"></a>
+  <a href="/assets/portfolio/solitaire/screenshots/ko/04-pyramid.jpg"><img src="/assets/portfolio/solitaire/screenshots/ko/04-pyramid.jpg" alt="피라미드 진행" width="1080" height="1920" loading="lazy"></a>
+  <a href="/assets/portfolio/solitaire/screenshots/ko/05-tripeaks.jpg"><img src="/assets/portfolio/solitaire/screenshots/ko/05-tripeaks.jpg" alt="트라이픽스 진행" width="1080" height="1920" loading="lazy"></a>
+  <a href="/assets/portfolio/solitaire/screenshots/ko/06-daily.png"><img src="/assets/portfolio/solitaire/screenshots/ko/06-daily.png" alt="데일리 챌린지 결과" width="1080" height="1920" loading="lazy"></a>
+  <a href="/assets/portfolio/solitaire/screenshots/ko/07-win.png"><img src="/assets/portfolio/solitaire/screenshots/ko/07-win.png" alt="딜 코드와 공유 버튼이 있는 승리 패널" width="1080" height="1920" loading="lazy"></a>
+  <a href="/assets/portfolio/solitaire/screenshots/ko/08-stats.png"><img src="/assets/portfolio/solitaire/screenshots/ko/08-stats.png" alt="통계 화면" width="1080" height="2400" loading="lazy"></a>
+</div>
+
+<ul class="video-grid">
+  <li class="video-card">
+    <a href="https://www.youtube.com/watch?v=_CiqN99N1tc" target="_blank" rel="noopener">
+      <span class="video-card__thumb">
+        <img src="https://img.youtube.com/vi/_CiqN99N1tc/hqdefault.jpg" alt="Mangru Solitaire 트레일러" loading="lazy">
+        <span class="video-card__play" aria-hidden="true">▶</span>
+      </span>
+      <span class="video-card__meta">
+        <span class="video-card__title">공식 트레일러</span>
+        <span class="video-card__company">YouTube · Studio Mangru</span>
+      </span>
+    </a>
+  </li>
+</ul>
+
 ## 프로젝트 한눈에 보기
 
 | 항목 | 값 |
@@ -320,34 +346,6 @@ public class AddressableSkinAssetGateway : ISkinAssetGateway
 - **저장된 스킨을 못 받을 때** — 오프라인으로 시작해 원격 스킨을 불러오지 못하면 앱에 포함된 기본 스킨으로 시작합니다. 사용자의 선택은 지우지 않아 다음 온라인 실행에서 돌아옵니다.
 - **멈춘 네트워크** — Addressables 2.4.1은 바이너리 카탈로그 다운로드에 타임아웃을 걸지 않아, 응답 없는 네트워크에서 앱 시작이 끝나지 않을 수 있었습니다. 요청 훅으로 전체 시간 상한을 걸었습니다.
 - **테스트 빌드 격리** — 테스트 빌드가 라이브 카탈로그를 받아 CRC 불일치로 문자열이 모두 깨진 일이 있었습니다. 카탈로그 이름은 플레이어 버전에서 나오므로, 배포 빌드가 아니면 버전에 `-ci.<run id>`나 `-dev`를 붙여 라이브 카탈로그와 섞이지 않게 했습니다.
-
-## 스크린샷 & 트레일러
-
-<div class="shot-grid">
-  <a href="/assets/portfolio/solitaire/screenshots/ko/02-lobby.png"><img src="/assets/portfolio/solitaire/screenshots/ko/02-lobby.png" alt="로비 화면" width="1080" height="2400" loading="lazy"></a>
-  <a href="/assets/portfolio/solitaire/screenshots/ko/01-klondike.png"><img src="/assets/portfolio/solitaire/screenshots/ko/01-klondike.png" alt="클론다이크 진행" width="1080" height="1920" loading="lazy"></a>
-  <a href="/assets/portfolio/solitaire/screenshots/ko/03-spider.jpg"><img src="/assets/portfolio/solitaire/screenshots/ko/03-spider.jpg" alt="스파이더 진행" width="1080" height="1920" loading="lazy"></a>
-  <a href="/assets/portfolio/solitaire/screenshots/ko/04-pyramid.jpg"><img src="/assets/portfolio/solitaire/screenshots/ko/04-pyramid.jpg" alt="피라미드 진행" width="1080" height="1920" loading="lazy"></a>
-  <a href="/assets/portfolio/solitaire/screenshots/ko/05-tripeaks.jpg"><img src="/assets/portfolio/solitaire/screenshots/ko/05-tripeaks.jpg" alt="트라이픽스 진행" width="1080" height="1920" loading="lazy"></a>
-  <a href="/assets/portfolio/solitaire/screenshots/ko/06-daily.png"><img src="/assets/portfolio/solitaire/screenshots/ko/06-daily.png" alt="데일리 챌린지 결과" width="1080" height="1920" loading="lazy"></a>
-  <a href="/assets/portfolio/solitaire/screenshots/ko/07-win.png"><img src="/assets/portfolio/solitaire/screenshots/ko/07-win.png" alt="딜 코드와 공유 버튼이 있는 승리 패널" width="1080" height="1920" loading="lazy"></a>
-  <a href="/assets/portfolio/solitaire/screenshots/ko/08-stats.png"><img src="/assets/portfolio/solitaire/screenshots/ko/08-stats.png" alt="통계 화면" width="1080" height="2400" loading="lazy"></a>
-</div>
-
-<ul class="video-grid">
-  <li class="video-card">
-    <a href="https://www.youtube.com/watch?v=_CiqN99N1tc" target="_blank" rel="noopener">
-      <span class="video-card__thumb">
-        <img src="https://img.youtube.com/vi/_CiqN99N1tc/hqdefault.jpg" alt="Mangru Solitaire 트레일러" loading="lazy">
-        <span class="video-card__play" aria-hidden="true">▶</span>
-      </span>
-      <span class="video-card__meta">
-        <span class="video-card__title">공식 트레일러</span>
-        <span class="video-card__company">YouTube · Studio Mangru</span>
-      </span>
-    </a>
-  </li>
-</ul>
 
 ## 최근 업데이트 (v0.0.17 – v0.0.21)
 
