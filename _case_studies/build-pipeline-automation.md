@@ -4,7 +4,7 @@ slug: build-pipeline-automation
 title: 플러그인 통합 & 빌드 파이프라인 자동화
 subtitle: 비엔지니어가 직접 빌드를 돌리는 CI/CD 환경 구축
 order: 2
-companies: [Bagelcode, StudioZoo, SZ Code Lab]
+companies: [Bagelcode, "SZ Code Lab (구 StudioZoo)"]
 tech: [Jenkins, Fastlane, Groovy, Shell, Java, Objective-C, C++, JavaScript, Unity Editor Scripting]
 mermaid: true
 metrics:

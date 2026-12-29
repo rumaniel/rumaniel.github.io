@@ -7,10 +7,10 @@ layout: page
 {% if projects.size > 0 %}
   <section class="portfolio-section">
     <h2 class="portfolio-section__title">
-      {% if page.lang == 'en' %}Side Projects{% else %}사이드 프로젝트{% endif %}
+      {% if page.lang == 'en' %}Studio Mangru Projects{% else %}Studio Mangru 프로젝트{% endif %}
     </h2>
     <p class="portfolio-section__intro">
-      {% if page.lang == 'en' %}Shipped products I built end-to-end on my own time.{% else %}직접 출시까지 끌고 간 개인 프로덕트입니다.{% endif %}
+      {% if page.lang == 'en' %}Products I designed, built, and released at my indie game studio.{% else %}인디 게임 스튜디오에서 직접 만들어 출시한 프로덕트입니다.{% endif %}
     </p>
     <ul class="portfolio-grid">
     {% for project in projects %}

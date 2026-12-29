@@ -4,7 +4,7 @@ slug: ugui-rendering-optimization
 title: UGUI 렌더링 최적화
 subtitle: 다회사·다게임에 걸친 라이브 게임 UI 성능 엔지니어링
 order: 1
-companies: [Bagelcode, StudioZoo, SZ Code Lab]
+companies: [Bagelcode, "SZ Code Lab (구 StudioZoo)"]
 tech: [Unity, UGUI, NGUI, C#, HLSL, Unity Profiler, Frame Debugger]
 mermaid: true
 metrics:
@@ -15,7 +15,7 @@ metrics:
   - label: 검증 단말
     value: iPhone 5s · 저사양 Android
   - label: 적용 타이틀
-    value: 8종 라이브 게임
+    value: 9종 라이브 게임
 permalink: /portfolio/ugui-rendering-optimization/
 lang: ko
 page_id: case-ugui
@@ -54,7 +54,7 @@ gists:
 
 ## Challenge
 
-Party Slots부터 Golden Mango Casino까지, **8종의 라이브 슬롯·캐주얼 게임**을 NGUI와 UGUI로 개발하면서 동일한 패턴이 반복적으로 나타났습니다. 로비의 복잡한 UI/UX 요구가 누적되고, 인게임에서 실시간 마스킹/클리핑이 추가되면, **Draw Call 폭증과 비효율적 Batching**으로 저사양 단말에서 프레임이 끊겼습니다. iPhone 5s 같은 레거시 타깃에서는 UX가 무너지는 임계점이 빨리 왔습니다.
+Party Slots부터 Golden Mango Casino까지, **9종의 라이브 슬롯·캐주얼 게임**을 NGUI와 UGUI로 개발하면서 동일한 패턴이 반복적으로 나타났습니다. 로비의 복잡한 UI/UX 요구가 누적되고, 인게임에서 실시간 마스킹/클리핑이 추가되면, **Draw Call 폭증과 비효율적 Batching**으로 저사양 단말에서 프레임이 끊겼습니다. iPhone 5s 같은 레거시 타깃에서는 UX가 무너지는 임계점이 빨리 왔습니다.
 
 ## Solution
 
@@ -97,5 +97,5 @@ UI 에셋이 추가될 때마다 최적화 구조가 깨지지 않도록, **에�
 ## Achievements
 
 - **저사양 단말에서 안정적 60 FPS** — *Slot & Dragons*에서 iPhone 5s 기준 Draw Call을 ~100 이하로 유지하면서 60 FPS 안정화.
-- **8종 라이브 타이틀에 동일 패턴 적용** — Bagelcode, StudioZoo, SZ Code Lab을 거치며 같은 원칙으로 신규 프로젝트마다 적용 시간 단축.
+- **9종 라이브 타이틀에 동일 패턴 적용** — Bagelcode와 SZ Code Lab(구 StudioZoo)을 거치며 같은 원칙으로 신규 프로젝트마다 적용 시간 단축.
 - **개발 생산성 향상** — 비엔지니어(디자이너·아티스트)도 인스펙터에서 직접 배치를 시도·검증할 수 있어, 엔지니어가 매 PR마다 손대지 않아도 되는 워크플로우 정착.
