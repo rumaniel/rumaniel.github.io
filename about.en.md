@@ -7,9 +7,9 @@ page_id: about
 ---
 # Hyojin Kim
 
-### General Game Programmer
+### Senior Unity / C# Engineer · Game Systems, Tools & Pipelines
 
-I am a lead programmer with over 10 years of game development experience.
+I am a Unity/C# engineer with over 10 years of experience building and operating live mobile games. I solve hard production problems and turn the fixes into systems that other projects and teams reuse. I currently run Studio Mangru, my indie game studio.
 
 My work spans the full product lifecycle, including Unity3D client development, Node.js/ASP.NET Core backend services, AWS/Terraform-based infrastructure as code, and CI/CD automation with Jenkins and GitHub Actions.
 
@@ -19,42 +19,59 @@ I have grown with teams from fewer than 10 people to global organizations of mor
 
 ### Core Competencies
 
-- **Game Client:** Unity3D (C#), Native Plugin (Java/Obj-C/Cpp)
+- **Game Client:** Unity3D (C#), Clean Architecture, VContainer, R3, UniTask, Addressables, asmdef modularization, NUnit
+- **Performance:** Unity Profiler, Memory Profiler, Frame Debugger, draw-call and GC reduction, UGUI Canvas optimization, custom HLSL
+- **Platform:** iOS (Objective-C), Android (Java), WebGL, third-party SDK integration
 - **Backend:** TypeScript/Node.js, ASP.NET Core
 - **Infrastructure & DevOps:** AWS, K8s, Terraform, Jenkins, GitHub Actions, Fastlane
-- **Data Engineering:** Google Analytics, BigQuery, Google Data Studio
+- **Data & Telemetry:** Firebase Analytics, publisher analytics (client and server), crash reporting, Splunk, Google Analytics, BigQuery, Google Data Studio
 
 ### Professional Experiences
 
-**SZ Code Lab**, June 2023 - Aug 2025, Lead Programmer
+**Studio Mangru**, Nov 2025 - Present, Founder & Developer (indie game studio)
 
-- Led Unity3D client and TypeScript/Node.js backend API server development.
+- **Project: [Mangru Solitaire](/portfolio/solitaire/) (Google Play, itch.io)**
+  - Built five game modes on a Unity-independent C# engine, with reproducible seeded deals and a budget-limited solver.
+  - Run 1,200+ test cases and releases through GitHub Actions CI/CD.
+  - Deliver card skins remotely with Addressables and Cloudflare R2, without a store update.
+- **Project: [Splat! Sticky](/portfolio/chap-sticky/) (itch.io)**
+  - Built a physics minigame in JavaScript with no engine, using fixed-step physics and collision interpolation.
+  - Verified that every throw lands identically across 5,280 cases and 22 frame schedules.
+
+**SZ Code Lab (formerly StudioZoo)**, June 2023 - Aug 2025, Lead Programmer
+
+- Led Unity3D client and TypeScript/Node.js backend API server development, and mentored engineers through code reviews and 1:1s.
 - Built and standardized AWS EKS infrastructure using Terraform and Helm (IaC).
-- Implemented CI/CD pipelines with GitHub Actions.
-- Automated mobile build and distribution workflows with Jenkins, Fastlane, and Firebase App Distribution.
-- Developed internal operation tools with React.
-- **Project: Golden Mango Casino (Jul 2024)**
+- Built CI/CD with GitHub Actions, Fastlane, and Firebase App Distribution, cutting build-to-deploy time by 50%+, and automated mobile builds with Jenkins.
+- Implemented publisher analytics on both the client and the server for two live titles, and added crash reporting to live clients.
+- Developed a React admin tool that let the liveops team manage game configuration without engineering support.
+- **Project: Golden Mango Casino (Jul 2024, 100k+ downloads)**
   - Led end-to-end client and server development.
-  - Applied high-availability architecture on Kubernetes.
+  - Applied high-availability architecture on Kubernetes, with service telemetry in Splunk.
 
-**StudioZoo,** Jun 2020 - Jun 2023, Lead Client Programmer
+**StudioZoo** (renamed SZ Code Lab in 2023), Jun 2020 - Jun 2023, Co-Founder & Lead Client Programmer
 
-- Designed and established the full development environment as an early startup member, including client, deployment, and infrastructure.
-- **Project: City of Holdem (Apr 2023)**
-  - Led full client and server development.
-  - Prototyped real-time multiplayer with Photon Engine Realtime, then rebuilt production APIs with ASP.NET and deployed to Azure Container Apps.
+- Designed and established the full development environment as a co-founder, including client, deployment, and infrastructure.
+- Led a team of 4-7 engineers; set up Jenkins build servers, Git workflows, and code conventions.
+- **Project: City of Holdem (Apr 2023, prototyped as HeadsUp Poker)**
+  - Led full client and server development, with a modular Unity client (asmdef, DI, MVP).
+  - Prototyped real-time multiplayer with Photon Engine Realtime, then rebuilt the game on a server-authoritative ASP.NET backend that shared C# content logic with the client, deployed to Azure Container Apps.
 - **Project: Slot & Dragons (Apr 2021)**
   - Led full game client development.
-  - Designed and implemented a data pipeline with Google Analytics + BigQuery.
+  - Held a stable 60 FPS with under 100 draw calls on iPhone 5s through custom HLSL and UGUI Canvas optimization.
+  - Designed Firebase Analytics events and built a data pipeline with Google Analytics + BigQuery.
   - Supported KPI visualization and data-driven decisions.
 
-**Bagelcode,** May 2017 - May 2020, Senior Client Programmer
+**Bagelcode,** May 2017 - May 2020, Lead Client Programmer (Senior → Lead)
 
-- Led client teams and cross-office technical collaboration.
+- Led the Seoul client team and technical collaboration with the London and Tel Aviv offices.
+- Resolved rendering bottlenecks in several live titles by refactoring the UGUI Canvas architecture.
 - Built a one-source multi-product build/deployment pipeline with Jenkins for rapid multi-app launches.
 - **Projects: Jackpotjoy Slots (Aug 2019), Starspins Slots (May 2019)**
   - Integrated publisher native SDKs (payments, ads) and developed internal plugins for stable live operations.
-- **Project: Club Vegas (Apr 2017)**
+- **Project: Club Vegas (Apr 2017, 100k+ MAU)**
+  - Core client engineer from day one through live service.
+  - Built visual scripting based on behavior trees and nested FSMs.
   - Built UGUI-based UI and slot content, and contributed to server-side content development in TypeScript.
 
 **Bagelcode,** Jan 2014 - Apr 2017, Client Programmer
@@ -64,6 +81,15 @@ I have grown with teams from fewer than 10 people to global organizations of mor
 - **Projects: Vegas Party Slots (Jan 2016), Party Slots (Apr 2014)**
   - Developed core game logic and UI with Unity3D (NGUI).
   - Implemented Android/iOS native utility code and publisher SDK integrations.
+
+---
+
+### Open Source
+
+- **Adjust Unity SDK:** traced an Android build conflict with Firebase Messaging and proposed the custom activity setting added in v5.1.0 ([#273](https://github.com/adjust/unity_sdk/issues/273)).
+- **Tinify API:** reported saves failing on private S3 buckets, then verified the `no-acl` option Tinify added ([#47](https://github.com/tinify/tinify-nodejs/issues/47)).
+- **.NET SDK:** reported a .NET 10 RC1 regression with a minimal repro; fixed in 10.0.100 ([#50778](https://github.com/dotnet/sdk/issues/50778)).
+- **Merged PRs:** Korean localization fix in Julius ([#777](https://github.com/bvschaik/julius/pull/777)), C# sample conventions in dotnet/samples ([#1596](https://github.com/dotnet/samples/pull/1596)).
 
 ---
 
@@ -92,4 +118,5 @@ Changwon National University, Mar 2007 - Feb 2014
 ## Languages
 
 - Korean (Native)
-- English (Intermediate) - capable of meetings and technical documentation for work
+- English (Professional Working Proficiency) - worked directly with studios and publishers in the US, UK, and Israel
+- Japanese (Beginner)

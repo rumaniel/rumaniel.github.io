@@ -4,7 +4,7 @@ slug: server-architecture
 title: 고가용성 게임 서버 플랫폼 아키텍처
 subtitle: 글로벌 런칭 트래픽 스파이크를 흡수하는 클라우드 네이티브 인프라 설계
 order: 3
-companies: [SZ Code Lab]
+companies: ["SZ Code Lab (구 StudioZoo)"]
 tech: [ASP.NET Core, Node.js, TypeScript, Docker, Kubernetes (EKS), AWS, Terraform, Photon Engine, CloudWatch, Splunk, ELK]
 mermaid: true
 metrics:
@@ -25,7 +25,7 @@ page_id: case-server
 
 두 프로젝트가 비슷한 시기에 서로 다른 종류의 서버 과제를 안겨줬습니다.
 
-- **City of Holdem** — 클라이언트와 서버를 같은 언어·같은 컨텐츠 모델로 묶어, 기획·개발이 한쪽만 보고 일할 수 있게 만들어야 했습니다.
+- **City of Holdem** (프로토타입명 HeadsUp Poker) — 클라이언트와 서버를 같은 언어·같은 컨텐츠 모델로 묶어, 기획·개발이 한쪽만 보고 일할 수 있게 만들어야 했습니다.
 - **Golden Mango Casino** — 글로벌 런칭 + 대규모 마케팅 캠페인에서 발생하는 트래픽 스파이크를 흡수해야 했고, 그 인프라를 **소수 인원이 관리 가능**해야 했습니다.
 
 ## Solution

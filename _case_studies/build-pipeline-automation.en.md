@@ -4,7 +4,7 @@ slug: build-pipeline-automation
 title: Plugin Integration & Build Pipeline Automation
 subtitle: A self-service CI/CD environment that non-engineers can actually run
 order: 2
-companies: [Bagelcode, StudioZoo, SZ Code Lab]
+companies: [Bagelcode, "SZ Code Lab (formerly StudioZoo)"]
 tech: [Jenkins, Fastlane, Groovy, Shell, Java, Objective-C, C++, JavaScript, Unity Editor Scripting]
 mermaid: true
 metrics:

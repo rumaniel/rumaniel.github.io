@@ -4,7 +4,7 @@ slug: server-architecture
 title: High-Availability Game Server Platform Architecture
 subtitle: A cloud-native foundation that absorbs launch-day traffic for a small team to run
 order: 3
-companies: [SZ Code Lab]
+companies: ["SZ Code Lab (formerly StudioZoo)"]
 tech: [ASP.NET Core, Node.js, TypeScript, Docker, Kubernetes (EKS), AWS, Terraform, Photon Engine, CloudWatch, Splunk, ELK]
 mermaid: true
 metrics:
@@ -25,7 +25,7 @@ page_id: case-server
 
 Two projects arrived around the same time with very different server-side asks.
 
-- **City of Holdem** — Unify the client and server so feature developers could write cross-platform content logic in one language.
+- **City of Holdem** (prototyped as HeadsUp Poker) — Unify the client and server so feature developers could write cross-platform content logic in one language.
 - **Golden Mango Casino** — Survive global-launch and marketing-campaign traffic spikes, and stay **manageable by a small engineering team**.
 
 ## Solution

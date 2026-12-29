@@ -4,7 +4,7 @@ slug: ugui-rendering-optimization
 title: UGUI Rendering Optimization
 subtitle: Live-game UI performance engineering across multiple companies and titles
 order: 1
-companies: [Bagelcode, StudioZoo, SZ Code Lab]
+companies: [Bagelcode, "SZ Code Lab (formerly StudioZoo)"]
 tech: [Unity, UGUI, NGUI, C#, HLSL, Unity Profiler, Frame Debugger]
 mermaid: true
 metrics:
@@ -15,7 +15,7 @@ metrics:
   - label: Reference Device
     value: iPhone 5s · low-end Android
   - label: Live Titles
-    value: 8 shipped games
+    value: 9 shipped games
 permalink: /portfolio/ugui-rendering-optimization/
 lang: en
 page_id: case-ugui
@@ -54,7 +54,7 @@ gists:
 
 ## Challenge
 
-Across **eight live slot and casual titles** — Party Slots, Vegas Party Slots, Club Vegas, Epic Diamond Slots, Jackpotjoy, Starspins, Slot & Dragons, City of Holdem, and Golden Mango Casino — the same pattern recurred. Out-game lobbies accumulated dense UI/UX requirements, and in-game features added real-time masking/clipping. The result was **draw-call explosions and broken batching**, which produced critical frame drops on low-end devices. The breaking point came fast on legacy targets like the iPhone 5s.
+Across **nine live slot and casual titles** — Party Slots, Vegas Party Slots, Club Vegas, Epic Diamond Slots, Jackpotjoy, Starspins, Slot & Dragons, City of Holdem, and Golden Mango Casino — the same pattern recurred. Out-game lobbies accumulated dense UI/UX requirements, and in-game features added real-time masking/clipping. The result was **draw-call explosions and broken batching**, which produced critical frame drops on low-end devices. The breaking point came fast on legacy targets like the iPhone 5s.
 
 ## Solution
 
@@ -97,5 +97,5 @@ To keep new assets from breaking the batching structure, I shipped **editor insp
 ## Achievements
 
 - **Rock-solid 60 FPS on low-end devices.** *Slot & Dragons* held a steady 60 FPS with draw calls kept around ≤100 on iPhone 5s-class hardware.
-- **Same playbook applied across eight live titles.** Bagelcode → StudioZoo → SZ Code Lab — each new project converged on the optimized structure faster than the last.
+- **Same playbook applied across nine live titles.** From Bagelcode to SZ Code Lab (formerly StudioZoo), each new project converged on the optimized structure faster than the last.
 - **Productivity multiplier for non-engineers.** Inspector-driven scripts let design and art teams validate UI placements without an engineer in the loop, freeing core engineering time.
