@@ -446,6 +446,16 @@ html[data-theme="dark"] .post-readmore:hover {
 	border: 1px solid var(--table-grid);
 	vertical-align: top;
 	color: var(--ink);
+	/* Size columns by whole words; the inherited "anywhere" splits them */
+	overflow-wrap: break-word;
+}
+
+/* Long identifiers may still wrap, so code does not widen the table */
+.post-content th code,
+.post-content td code,
+.page-content th code,
+.page-content td code {
+	overflow-wrap: anywhere;
 }
 
 .post-content th,
@@ -485,6 +495,18 @@ html[data-theme="dark"] .post-readmore:hover {
 .post-content table.toc-table .toc-num {
 	font-variant-numeric: tabular-nums;
 	margin-right: 0.15em;
+}
+
+/* On small screens a table that needs more room scrolls inside itself */
+@media (max-width: 720px) {
+	.post-content table:not(:has(img)),
+	.page-content table:not(:has(img)),
+	.post-content table.toc-table {
+		display: block;
+		width: fit-content;
+		max-width: 100%;
+		overflow-x: auto;
+	}
 }
 
 /* Section number added by toc-backlinks.js; links back to the TOC table */
