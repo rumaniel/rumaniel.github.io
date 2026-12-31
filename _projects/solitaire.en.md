@@ -208,7 +208,7 @@ private static bool IsUselessKingMove(PileState source, int sourceIndex, PileSta
 
 The enumerator is also written cheap-checks-first, so the common "can the player do *anything*?" query short-circuits on the first viable move.
 
-## Five modes + solvers: picking winnable deals
+## Five modes, solvers in four: picking winnable deals
 
 Growing from one mode to five kept a single rule: **each mode's logic lives only as an independent Strategy in `Service`, while the board representation stays a shared pure type in `Model`**. That's why pile games (Klondike/Easthaven/Spider) and board games (Pyramid/TriPeaks) coexist in one codebase without knowing each other's rules.
 

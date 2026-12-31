@@ -1311,6 +1311,19 @@ html[data-theme="dark"] .category-count {
 	gap: 0.9rem;
 }
 
+.about-highlights {
+	margin: 0 0 1.75rem;
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 0.9rem;
+}
+
+@media (max-width: 720px) {
+	.about-highlights {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
 .case-study__metric {
 	padding: 0.85rem 1rem;
 	border: 1px solid var(--card-border);
