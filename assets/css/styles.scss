@@ -1307,8 +1307,17 @@ html[data-theme="dark"] .category-count {
 .case-study__metrics {
 	margin: 0;
 	display: grid;
-	grid-template-columns: 1fr 1fr;
+	grid-template-columns: 1fr;
 	gap: 0.9rem;
+}
+
+/* The page wrapper (.page-content) sets overflow-wrap: anywhere, which lets grid
+   columns shrink below a word and split it. break-word counts the whole word. */
+.case-study__metrics,
+.case-study-card__metrics,
+.about-highlights {
+	word-break: keep-all;
+	overflow-wrap: break-word;
 }
 
 .about-highlights {
@@ -1554,6 +1563,13 @@ html[data-theme="dark"] .category-count {
 
 	.video-grid {
 		grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+	}
+}
+
+@media (max-width: 359px) {
+	.about-highlights,
+	.case-study__metrics {
+		grid-template-columns: 1fr;
 	}
 }
 
