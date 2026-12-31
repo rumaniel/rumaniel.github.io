@@ -39,7 +39,7 @@
 
     function render() {
       document.querySelectorAll('.mermaid').forEach((el) => {
-        if (!el.dataset.src) el.dataset.src = el.textContent.trim();
+        if (!el.dataset.src) el.dataset.src = el.innerHTML.trim();
         else el.innerHTML = el.dataset.src;
         el.removeAttribute('data-processed');
       });
