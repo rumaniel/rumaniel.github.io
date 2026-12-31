@@ -506,6 +506,7 @@ html[data-theme="dark"] .post-readmore:hover {
 		width: fit-content;
 		max-width: 100%;
 		overflow-x: auto;
+		border: 0; /* the cells draw the outline; as a block the theme's shows too */
 	}
 }
 
