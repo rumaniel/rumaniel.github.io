@@ -30,6 +30,7 @@ page_id: contributions
 
 ## 기술 글
 
+- **[Unity CoreCLR 전환 대비 마이그레이션 체크리스트](/unity-coreclr-migration/)** (2026): Unity의 공식 업그레이드 가이드를 바탕으로, Mono가 CoreCLR로 바뀌기 전에 기존 프로젝트에서 점검할 항목을 정리한 글. static 상태 초기화와 코드 리로드, API 변경을 예제로 설명하고 점검 순서를 제안합니다.
 - **[UnityYAML과 Unicode](/unityyaml-unicode-unity-serializer/)** (2026): 이모지가 든 현지화 에셋을 Unity가 다시 읽지 못하는 문제를 추적한 글. Serializer가 쓴 이스케이프를 같은 엔진의 파서가 거부하는 과정과 CI에서 미리 찾는 방법을 정리했습니다.
 
 ## 머지된 PR

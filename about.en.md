@@ -7,6 +7,8 @@ page_id: about
 ---
 # Hyojin Kim
 
+[GitHub](https://github.com/{{ site.github_username }}) · [Email](mailto:{{ site.email }})
+
 ### Senior Unity / C# Engineer · Game Systems, Tools & Pipelines
 
 <dl class="about-highlights">

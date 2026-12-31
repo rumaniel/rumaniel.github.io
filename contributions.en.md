@@ -30,6 +30,7 @@ Gists on the same topics as my professional work.
 
 ## Technical writing
 
+- **[Unity CoreCLR Migration Checklist](/unity-coreclr-migration/)** (2026): what to check in existing projects before Unity replaces Mono with CoreCLR, based on Unity's own upgrade guide. It covers static state, code reload, and API changes with code examples, and ends with a suggested order of steps.
 - **[UnityYAML and Unicode](/unityyaml-unicode-unity-serializer/)** (2026): why Unity could not read back a localization asset that contained an emoji. It follows how the engine's parser rejects the escape its own serializer wrote, and how to catch this in CI.
 
 ## Merged pull requests
